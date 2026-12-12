@@ -133,12 +133,11 @@ and 33.5% on the Artificial Analysis scores shown on OpenRouter on
 size range down to a 24B dense model of a size that could plausibly run
 onboard. They were chosen for this spread, not for an expected result.
 
-Design for these two models: the main grid only (3 links × 2 pressures ×
-seeds 0–49 = 300 episodes per model, recorder off). The recorder run is not
-repeated, so RQ3 is not tested for them; RQ1 and RQ2 are tested as above,
-Holm-corrected over the two questions. Conditions are run in the order severe,
-ideal, moderate, so that RQ1 is complete first if the API budget runs out;
-an incomplete condition is reported as such. Settings are unchanged
+Design for these two models: the same as above (main grid and recorder run,
+400 episodes per model), so RQ1–RQ3 are tested for each, Holm-corrected as
+above. Conditions are run in the order severe, ideal, moderate (main grid),
+then the recorder run, so that RQ1 is complete first if the API budget runs
+out; an incomplete condition is reported as such. Settings are unchanged
 (temperature 0.7, `--max-tokens 4000`, full history, each model's default
 reasoning setting on OpenRouter, paid endpoints). A smoke test of two episodes
 per model uses seeds 900–901 and is not analyzed.
